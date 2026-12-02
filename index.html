@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nihilisme — сервери, мережі й трохи коду</title>
+<meta name="description" content="Nihilisme — інструменти для серверів, мережі, друку, телевізорів і домашньої лабораторії. Відкриті проєкти й блог.">
+<meta name="theme-color" content="#17181c">
+<meta property="og:title" content="Nihilisme">
+<meta property="og:description" content="Сервери, мережі й трохи коду. Проєкти і блог.">
+<meta property="og:image" content="https://nihilisme.pp.ua/assets/img/slipdrukka.jpg">
+<link rel="stylesheet" href="assets/dust.css">
+<link rel="alternate" hreflang="en" href="en/">
+</head>
+<body>
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<nav class="bar">
+  <a class="logo" href="#top"><svg width="18" height="18" viewBox="0 0 64 64" fill="none" stroke="#e9ece9" stroke-width="6" stroke-linecap="round"><circle cx="32" cy="32" r="24"/><path d="M15 49 49 15"/></svg>NIHILISME</a>
+  <span class="sp"></span>
+  <a href="#work">Проєкти</a>
+  <a href="#blog">Блог</a>
+  <a href="#contact">Контакт</a>
+  <a href="en/">EN</a>
+</nav>
+
+<main id="top">
+  <section class="intro">
+    <svg class="mark" viewBox="0 0 64 64" fill="none" stroke="#e9ece9" stroke-width="4" stroke-linecap="round" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M15 49 49 15"/></svg>
+    <div class="name">NIHILISME</div>
+    <div class="tag mono">Сервери, мережі<br>й трохи коду.</div>
+    <div class="sub">мої проєкти і блог про те, як я їх ламав і лагодив</div>
+    <div class="scroll mono">гортайте ↓</div>
+  </section>
+
+  <section class="chapter">
+    <div class="inner big" data-stagger>
+      <div class="kicker rv">01 — коротко</div>
+      <p class="rv">Займаюсь <em>цікавими проєктами</em>, які мені цікаві.</p>
+      <p class="rv">Коли щось бісить уже втретє — <em>пишу програму</em>.</p>
+      <p class="rv">Іноді вона навіть працює з першого разу.</p>
+      <p class="rv">Те, що вийшло нормальним, — <em>тут</em>.</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="work">
+    <div class="inner">
+      <div class="kicker rv">02 — проєкти</div>
+      <h2 class="h2 rv">Що з цього <em>вийшло</em>.</h2>
+
+      <article class="project">
+        <div data-stagger>
+          <div class="num rv">01</div>
+          <h3 class="rv">SlipDrukka</h3>
+          <p class="rv">Принтери в магазинах, сервер — деінде, і щоразу то порти прокидай, то VPN піднімай. Набридло — зробив, щоб друкувало через інтернет саме. Поставив і забув.</p>
+          <ul class="facts rv"><li>вбудований WireGuard, без прокидання портів</li><li>черга, коли зв'язку нема</li><li>Go · MSI · українська й англійська</li></ul>
+          <div class="links rv"><a href="https://github.com/TrueNihilisme/SlipDrukka">GitHub</a><a href="https://blog.nihilisme.pp.ua/posts/slipdrukka-druk-do-magazyniv/">Як це працює</a></div>
+        </div>
+        <div class="shot rv"><img src="assets/img/slipdrukka.jpg" alt="SlipDrukka: панель сервера" loading="lazy"></div>
+      </article>
+
+      <article class="project">
+        <div data-stagger>
+          <div class="num rv">02</div>
+          <h3 class="rv">Molekit</h3>
+          <p class="rv">Mole класно чистить Mac, але живе в терміналі, а команди я вічно забуваю. Загорнув у нормальне вікно з кнопками.</p>
+          <ul class="facts rv"><li>SwiftUI, скло й анімації</li><li>що зробить — видно до натискання</li></ul>
+          <div class="links rv"><a href="https://github.com/TrueNihilisme/Molekit">GitHub</a><a href="https://blog.nihilisme.pp.ua/posts/molekit-mac-cleaner-swiftui/">Про Molekit</a></div>
+        </div>
+        <div class="shot rv"><img src="assets/img/molekit.jpg" alt="Molekit: огляд Mac" loading="lazy"></div>
+      </article>
+
+      <article class="project">
+        <div data-stagger>
+          <div class="num rv">03</div>
+          <h3 class="rv">lampac-mcp</h3>
+          <p class="rv">Хотілось, щоб головний екран Lampa сам підбирав, що глянути ввечері. Тепер ряди збирає ШІ, а я тільки гортаю.</p>
+          <ul class="facts rv"><li>MCP-сервер — керування з агента</li><li>працює вдома, без хмар</li></ul>
+          <div class="links rv"><a href="https://github.com/TrueNihilisme/lampac-mcp">GitHub</a></div>
+        </div>
+        <div class="shot rv"><img src="assets/img/lampac-mcp.jpg" alt="lampac-mcp: кабінет" loading="lazy"></div>
+      </article>
+
+      <div class="others" data-stagger>
+        <a class="rv" href="https://github.com/TrueNihilisme/glint"><b>Glint</b><span>фронтенд для Samsung Tizen 4 у стилі Apple TV</span></a>
+        <a class="rv" href="https://github.com/TrueNihilisme/lampac-extra"><b>lampac-extra</b><span>онлайн-модулі для Lampac NextGen</span></a>
+        <a class="rv" href="https://github.com/TrueNihilisme/whisper-scrawl"><b>whisper-scrawl</b><span>локальна розшифровка голосу на whisper.cpp</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="blog">
+    <div class="inner">
+      <div class="kicker rv">03 — блог</div>
+      <h2 class="h2 rv">Що зламалось і <em>як полагодив</em>.</h2>
+      <div class="posts" data-stagger>
+        <a class="rv" href="https://blog.nihilisme.pp.ua/posts/slipdrukka-druk-do-magazyniv/"><time>16.11.2026</time><b>SlipDrukka: друк з Windows Server на принтери в магазинах без VPN і прокинутих портів</b><i>→</i></a>
+        <a class="rv" href="https://blog.nihilisme.pp.ua/posts/molekit-mac-cleaner-swiftui/"><time>16.11.2026</time><b>Molekit: вікно з кнопками для Mole, щоб чистити Mac без термінала</b><i>→</i></a>
+        <a class="rv" href="https://blog.nihilisme.pp.ua/posts/svitlo-za-dobu-n8n-telegram/"><time>21.10.2026</time><b>Скільки не було світла: ранкове зведення в Telegram через n8n і Home Assistant</b><i>→</i></a>
+        <a class="rv" href="https://blog.nihilisme.pp.ua/posts/crowdsec-cloudflare-bruteforce/"><time>27.08.2026</time><b>3 шари захисту від брутфорсу: Cloudflare + CrowdSec + Traefik</b><i>→</i></a>
+      </div>
+      <a class="all rv" href="https://blog.nihilisme.pp.ua/">Усі пости →</a>
+    </div>
+  </section>
+
+  <section class="chapter outro" id="contact">
+    <div class="inner">
+      <div class="kicker rv">04 — де мене знайти</div>
+      <h2 class="h2 rv">Пиши, <em>не соромся</em>.</h2>
+      <p class="lead rv">Код — на GitHub, історії про те, скільки разів воно падало, — в блозі.</p>
+      <div class="contacts rv"><a href="https://github.com/TrueNihilisme">GitHub</a><a href="https://blog.nihilisme.pp.ua/">Блог</a></div>
+    </div>
+  </section>
+</main>
+
+<footer><span>© Nihilisme</span><span>nihilisme.pp.ua</span></footer>
+<script src="assets/dust.js"></script>
+</body>
+</html>

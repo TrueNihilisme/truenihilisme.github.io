@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nihilisme — servers, networks and a bit of code</title>
+<meta name="description" content="Nihilisme — servers, networks and a bit of code. Open-source projects and a blog.">
+<meta name="theme-color" content="#17181c">
+<meta property="og:title" content="Nihilisme">
+<meta property="og:description" content="Servers, networks and a bit of code. Projects and a blog.">
+<meta property="og:image" content="https://nihilisme.pp.ua/assets/img/slipdrukka.jpg">
+<link rel="stylesheet" href="../assets/dust.css">
+<link rel="alternate" hreflang="uk" href="../">
+</head>
+<body>
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<nav class="bar">
+  <a class="logo" href="#top"><svg width="18" height="18" viewBox="0 0 64 64" fill="none" stroke="#e9ece9" stroke-width="6" stroke-linecap="round"><circle cx="32" cy="32" r="24"/><path d="M15 49 49 15"/></svg>NIHILISME</a>
+  <span class="sp"></span>
+  <a href="#work">Projects</a>
+  <a href="#blog">Blog</a>
+  <a href="#contact">Contact</a>
+  <a href="../">UA</a>
+</nav>
+
+<main id="top">
+  <section class="intro">
+    <svg class="mark" viewBox="0 0 64 64" fill="none" stroke="#e9ece9" stroke-width="4" stroke-linecap="round" aria-hidden="true"><circle cx="32" cy="32" r="24"/><path d="M15 49 49 15"/></svg>
+    <div class="name">NIHILISME</div>
+    <div class="tag mono">Servers, networks<br>and a bit of code.</div>
+    <div class="sub">my projects, and a blog about how I broke and fixed them</div>
+    <div class="scroll mono">scroll ↓</div>
+  </section>
+
+  <section class="chapter">
+    <div class="inner big" data-stagger>
+      <div class="kicker rv">01 — in short</div>
+      <p class="rv">I work on <em>interesting projects</em> that I find interesting.</p>
+      <p class="rv">When something annoys me for the third time, <em>I write a program</em>.</p>
+      <p class="rv">Sometimes it even works the first time.</p>
+      <p class="rv">The ones that turned out fine are <em>here</em>.</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="work">
+    <div class="inner">
+      <div class="kicker rv">02 — projects</div>
+      <h2 class="h2 rv">What <em>came out</em> of it.</h2>
+
+      <article class="project">
+        <div data-stagger>
+          <div class="num rv">01</div>
+          <h3 class="rv">SlipDrukka</h3>
+          <p class="rv">Printers in the shops, the server somewhere else, and every time it’s either forward a port or set up a VPN. Got tired of it — now it just prints over the internet. Install and forget.</p>
+          <ul class="facts rv"><li>built-in WireGuard, no port forwarding</li><li>offline queue when the link is down</li><li>Go · MSI · Ukrainian and English</li></ul>
+          <div class="links rv"><a href="https://github.com/TrueNihilisme/SlipDrukka">GitHub</a><a href="https://blog.nihilisme.pp.ua/posts/slipdrukka-druk-do-magazyniv/">How it works (UA)</a></div>
+        </div>
+        <div class="shot rv"><img src="../assets/img/slipdrukka.jpg" alt="SlipDrukka: server panel" loading="lazy"></div>
+      </article>
+
+      <article class="project">
+        <div data-stagger>
+          <div class="num rv">02</div>
+          <h3 class="rv">Molekit</h3>
+          <p class="rv">Mole cleans a Mac really well, but it lives in the terminal and I keep forgetting the commands. Wrapped it in a proper window with buttons.</p>
+          <ul class="facts rv"><li>SwiftUI, glass and animations</li><li>you see what it will do before you click</li></ul>
+          <div class="links rv"><a href="https://github.com/TrueNihilisme/Molekit">GitHub</a><a href="https://blog.nihilisme.pp.ua/posts/molekit-mac-cleaner-swiftui/">About Molekit (UA)</a></div>
+        </div>
+        <div class="shot rv"><img src="../assets/img/molekit.jpg" alt="Molekit: Mac overview" loading="lazy"></div>
+      </article>
+
+      <article class="project">
+        <div data-stagger>
+          <div class="num rv">03</div>
+          <h3 class="rv">lampac-mcp</h3>
+          <p class="rv">I wanted the Lampa home screen to pick something to watch in the evening by itself. Now an AI builds the rows and I just scroll.</p>
+          <ul class="facts rv"><li>an MCP server — drive it from an agent</li><li>runs at home, no cloud</li></ul>
+          <div class="links rv"><a href="https://github.com/TrueNihilisme/lampac-mcp">GitHub</a></div>
+        </div>
+        <div class="shot rv"><img src="../assets/img/lampac-mcp.jpg" alt="lampac-mcp: dashboard" loading="lazy"></div>
+      </article>
+
+      <div class="others" data-stagger>
+        <a class="rv" href="https://github.com/TrueNihilisme/glint"><b>Glint</b><span>an Apple-TV-like front-end for Samsung Tizen 4</span></a>
+        <a class="rv" href="https://github.com/TrueNihilisme/lampac-extra"><b>lampac-extra</b><span>online modules for Lampac NextGen</span></a>
+        <a class="rv" href="https://github.com/TrueNihilisme/whisper-scrawl"><b>whisper-scrawl</b><span>local speech-to-text on whisper.cpp</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="blog">
+    <div class="inner">
+      <div class="kicker rv">03 — blog (in Ukrainian)</div>
+      <h2 class="h2 rv">What broke and <em>how I fixed it</em>.</h2>
+      <div class="posts" data-stagger>
+        <a class="rv" href="https://blog.nihilisme.pp.ua/posts/slipdrukka-druk-do-magazyniv/"><time>16.11.2026</time><b>SlipDrukka: друк з Windows Server на принтери в магазинах без VPN і прокинутих портів</b><i>→</i></a>
+        <a class="rv" href="https://blog.nihilisme.pp.ua/posts/molekit-mac-cleaner-swiftui/"><time>16.11.2026</time><b>Molekit: вікно з кнопками для Mole, щоб чистити Mac без термінала</b><i>→</i></a>
+        <a class="rv" href="https://blog.nihilisme.pp.ua/posts/svitlo-za-dobu-n8n-telegram/"><time>21.10.2026</time><b>Скільки не було світла: ранкове зведення в Telegram через n8n і Home Assistant</b><i>→</i></a>
+        <a class="rv" href="https://blog.nihilisme.pp.ua/posts/crowdsec-cloudflare-bruteforce/"><time>27.08.2026</time><b>3 шари захисту від брутфорсу: Cloudflare + CrowdSec + Traefik</b><i>→</i></a>
+      </div>
+      <a class="all rv" href="https://blog.nihilisme.pp.ua/">All posts →</a>
+    </div>
+  </section>
+
+  <section class="chapter outro" id="contact">
+    <div class="inner">
+      <div class="kicker rv">04 — where to find me</div>
+      <h2 class="h2 rv">Say hi, <em>don’t be shy</em>.</h2>
+      <p class="lead rv">The code is on GitHub; the stories about how many times it fell over are on the blog.</p>
+      <div class="contacts rv"><a href="https://github.com/TrueNihilisme">GitHub</a><a href="https://blog.nihilisme.pp.ua/">Blog</a></div>
+    </div>
+  </section>
+</main>
+
+<footer><span>© Nihilisme</span><span>nihilisme.pp.ua</span></footer>
+<script src="../assets/dust.js"></script>
+</body>
+</html>
